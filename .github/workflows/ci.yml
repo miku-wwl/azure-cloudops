@@ -21,7 +21,7 @@ jobs:
       - run: python -m pip install --disable-pip-version-check -r textbook/tools/requirements-learning.txt
       - run: python docs/verify_learning.py
   terraform-offline:
-    name: Representative Terraform mock tests
+    name: Representative Terraform offline contract tests
     runs-on: ubuntu-24.04
     env:
       TF_INPUT: '0'

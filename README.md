@@ -16,7 +16,7 @@ Azure CloudOps 的 23 讲以云运维故障为线索，结合机制图、配置�
 
 ## 当前离线验证
 
-[Terraform 示例](<textbook/chapters/AZ07-01/labs/terraform-core/>)保留原始 mock 测试。CI 还核对正式 PDF、合集、课程引用与远端归档标签，并扫描凭据。
+[Terraform 示例](<textbook/chapters/AZ07-01/labs/terraform-core/>)保留基于内置 `terraform_data` 的 plan 契约测试。CI 还核对正式 PDF、合集、课程引用与远端归档标签，并扫描凭据。
 
 ## 状态与许可
 
