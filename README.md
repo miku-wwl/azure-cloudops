@@ -4,6 +4,8 @@
 
 ## 开始学习
 
+当前教材为 v1.0.1 编辑冻结版，23 讲共 199 页。PDF 和可编辑源稿的 ZIP 随 `main` 提供，归档哈希和清单条目见[出版清单](textbook/dist/publication-manifest.json)。
+
 - [课程目录与 23 讲核心问题](textbook/CURRICULUM.md)
 - [下载 23 讲 PDF 合集](textbook/dist/Azure-CloudOps-PDF.zip)
 - [下载可编辑教材与实验源码](textbook/dist/Azure-CloudOps-Sources.zip)
@@ -16,6 +18,8 @@
 先读对应章节及实验目录中的说明。每个实验列出所需环境、权限、命令、预期结果、排错和清理步骤。多数实验使用本地模型或离线配置，不需要 Azure 订阅；涉及 Azure 的示例会标明它是文档配置、只读操作还是未来现场实验。请以具体实验的前置条件为准：常见依赖包括 Python、Terraform、PowerShell，以及少数实验需要的 Docker 或 Kubernetes 本地环境。
 
 ## 验证范围
+
+教材编辑冻结及离线验收见[出版冻结记录](textbook/maintainer/EDITORIAL_FREEZE.md)。完整的 Stage 3 现场验证仍待完成。IR-11 已记录计划资源的创建和清理，实际账单保持 `BILLING_PENDING`。[现场实验目录](textbook/maintainer/LIVE_LAB_CATALOGUE.md)
 
 配置说明以章节列出的 Microsoft 与工具官方文档为依据；本地模拟结果只证明给定模型的行为，不等于 Azure 服务已实测。七条 KQL 查询模板尚未在真实 Log Analytics workspace 执行。一次 App Service 现场尝试只完成临时资源计划的创建与清理，Web App 发布和回退未在 Azure 验证。本书使用原理图，没有 Azure Portal 实拍截图。
 

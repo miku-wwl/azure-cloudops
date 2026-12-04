@@ -1759,11 +1759,11 @@
         },
         {
           "path": "tools/requirements-ci.txt",
-          "sha256": "08a5c844dbf80294bd8704a25565e723a946d8354c6a9585010159513f4c6bb1"
+          "sha256": "624c983d34362e818878e0cbc0b6b7bc2ccb57a305cdcb0586de0df640247861"
         },
         {
           "path": "tools/requirements-controlled-apply.txt",
-          "sha256": "47f9d65a21898d47bcdb492a2b2abf5e9a767e738eeaa329151706ed6c950f87"
+          "sha256": "8b5c18678b29b5e8e0fb586a35ac1dce3ccd9da321e8f12ace0e118350b4e568"
         },
         {
           "path": "tools/shot.py",
@@ -1835,8 +1835,8 @@
         }
       ],
       "entry_count": 433,
-      "sha256": "0ff39dde7d00bbd1b71b07bc6ef3471e5d887f82ec0a715dafff411393ecb8da",
-      "size_bytes": 1086246
+      "sha256": "8555e473f8a6d5ffa719183d98b037b26b48b51ca05427c64aa18e2c51f2ebfe",
+      "size_bytes": 1086249
     }
   },
   "format_version": 2,
