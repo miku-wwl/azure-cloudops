@@ -139,9 +139,9 @@ VM `Stopped` 与 `Deallocated` 不是同一个费用状态。guest OS 关机后�
 
 ## 本地实验：成本账本不丢数，也不误删
 
-附带的 [cost-recovery lab](labs/cost-recovery/README.md) 读取纯合成账本，分别汇总 actual/amortized、gross charges/credits、标签归属、共享池分配、按小时的未用承诺、预算阈值和资源保留决策。修订 fixture 后，逐项模拟 `Stopped`、`Deallocated`、detached disk、未归属 shared cost、跨视图混加和超预算等情形。结果只证明测试输入符合明确的教学合同，不模拟 Azure 的定价引擎、账单、Tag inheritance、reservation matching 或资源删除行为。
+附带的 [cost-recovery lab](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/FIN-01/labs/cost-recovery/README.md) 读取纯合成账本，分别汇总 actual/amortized、gross charges/credits、标签归属、共享池分配、按小时的未用承诺、预算阈值和资源保留决策。修订 fixture 后，逐项模拟 `Stopped`、`Deallocated`、detached disk、未归属 shared cost、跨视图混加和超预算等情形。结果只证明测试输入符合明确的教学合同，不模拟 Azure 的定价引擎、账单、Tag inheritance、reservation matching 或资源删除行为。
 
-Windows 命令和实验材料见 lab README。本地账本实验不访问 Azure；获批订阅的 Cost Management、Advisor 与残留资源查询步骤见[只读手册](labs/cost-recovery/FUTURE-LIVE-READONLY.md)。
+Windows 命令和实验材料见 lab README。本地账本实验不访问 Azure；获批订阅的 Cost Management、Advisor 与残留资源查询步骤见[只读手册](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/FIN-01/labs/cost-recovery/FUTURE-LIVE-READONLY.md)。
 
 ### 演算：把账本对到成本中心
 

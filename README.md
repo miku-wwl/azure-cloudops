@@ -1,28 +1,25 @@
-# Azure CloudOps — 云运维工程教材
+# Azure CloudOps 工程教材
 
-本仓库提供 23 讲中文 Azure CloudOps 技术教材，面向具备云平台、网络、身份、基础设施即代码或软件运维经验的工程师。课程通过具体故障引出机制，再用配置、演算和实验说明系统为什么如此运行。
+Azure CloudOps 的 23 讲以云运维故障为线索，结合机制图、配置和诊断演算。先阅读对应章节与正式 PDF，再用隔离环境中的代表性配置检查假设。
 
-## 开始学习
+## 学习入口
 
-当前教材为 v1.0.1 编辑冻结版，23 讲共 199 页。PDF 和可编辑源稿的 ZIP 随 `main` 提供，归档哈希和清单条目见[出版清单](textbook/dist/publication-manifest.json)。
+- [PDF 合集](<textbook/dist/Azure-CloudOps-PDF.zip>)与[各讲 PDF](textbook/dist/pdf/)。
+- [可编辑章节与图稿说明](textbook/README.md)。
+- [归档 Release、恢复命令及历史离线验证](docs/HISTORICAL_ARCHIVE.md)。
 
-- [课程目录与 23 讲核心问题](textbook/CURRICULUM.md)
-- [下载 23 讲 PDF 合集](textbook/dist/Azure-CloudOps-PDF.zip)
-- [下载可编辑教材与实验源码](textbook/dist/Azure-CloudOps-Sources.zip)
-- [阅读教材使用指南](textbook/README.md)
+章节与 SVG 原理图保留在 `textbook/chapters/`。现场材料及工具可由固定归档恢复。
 
-建议按以下顺序学习：治理与可靠性（AZ00–AZ01）→ 网络与 Private Link（AZ02）→ 身份与治理（AZ03）→ VM、应用、AKS 与数据服务（AZ04）→ 监控、日志与资源清单（AZ05）→ 备份与事故响应（AZ06）→ Terraform 与受控交付（AZ07）→ 混合网络（AZ08）→ FinOps（FIN-01）。课程目录说明每讲之间的依赖关系。
+## 课程目录
 
-## 实验准备
+[23 讲课程目录](textbook/CURRICULUM.md) · [架构决策与企业参考](textbook/architecture/README.md)
 
-先读对应章节及实验目录中的说明。每个实验列出所需环境、权限、命令、预期结果、排错和清理步骤。多数实验使用本地模型或离线配置，不需要 Azure 订阅；涉及 Azure 的示例会标明它是文档配置、只读操作还是未来现场实验。请以具体实验的前置条件为准：常见依赖包括 Python、Terraform、PowerShell，以及少数实验需要的 Docker 或 Kubernetes 本地环境。
+## 当前离线验证
 
-## 验证范围
+[Terraform 示例](<textbook/chapters/AZ07-01/labs/terraform-core/>)保留原始 mock 测试。CI 还核对正式 PDF、合集、课程引用与远端归档标签，并扫描凭据。
 
-教材编辑冻结及离线验收见[出版冻结记录](textbook/maintainer/EDITORIAL_FREEZE.md)。完整的 Stage 3 现场验证仍待完成。IR-11 已记录计划资源的创建和清理，实际账单保持 `BILLING_PENDING`。[现场实验目录](textbook/maintainer/LIVE_LAB_CATALOGUE.md)
+## 状态与许可
 
-配置说明以章节列出的 Microsoft 与工具官方文档为依据；本地模拟结果只证明给定模型的行为，不等于 Azure 服务已实测。七条 KQL 查询模板尚未在真实 Log Analytics workspace 执行。一次 App Service 现场尝试只完成临时资源计划的创建与清理，Web App 发布和回退未在 Azure 验证。本书使用原理图，没有 Azure Portal 实拍截图。
+v1.0.1 编辑版共 199 页。完整 Stage 3 仍未完成，七条 KQL 尚无真实 Workspace 运行证据，Web App 完整发布与回滚尚未验收。账单状态为 `BILLING_PENDING`。
 
-## 许可
-
-仓库依据 Apache License 2.0 发布。使用示例前，请按自身环境核对服务支持、权限、区域和费用。
+教材与示例采用 [Apache 2.0](LICENSE)。

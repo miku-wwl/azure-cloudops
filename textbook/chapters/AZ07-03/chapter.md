@@ -96,9 +96,9 @@ Plan Artifact 可能暴露配置值或敏感数据。只发布必要文件，限
 
 ## 企业交付模板：Plan、Review、Apply
 
-[`enterprise-pipeline.yml`](labs/azure-pipelines/enterprise-pipeline.yml) 展示一个默认关闭云端交付的企业模板：默认只保留离线 `Validate`；显式启用后才会加入 `Plan → PlanReview → Apply`。独立的 [`azure-pipelines.yml`](labs/azure-pipelines/azure-pipelines.yml) 只运行离线检查；服务端资源设置见该实验的 [README](labs/azure-pipelines/README.md)。
+[`enterprise-pipeline.yml`](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ07-03/labs/azure-pipelines/enterprise-pipeline.yml) 展示一个默认关闭云端交付的企业模板：默认只保留离线 `Validate`；显式启用后才会加入 `Plan → PlanReview → Apply`。独立的 [`azure-pipelines.yml`](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ07-03/labs/azure-pipelines/azure-pipelines.yml) 只运行离线检查；服务端资源设置见该实验的 [README](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ07-03/labs/azure-pipelines/README.md)。
 
-`Plan` 使用 Plan 专用 WIF Service Connection、受限 agent pool、只含目标 metadata 的 Variable Group，以及由 owner 管理的 backend/tfvars Secure Files。YAML 把连接名作为 compile-time 字符串参数；Service Connection 不能通过运行时变量替换。Backend 文件在仓库外，哈希进入 manifest。根模块 [`versions.tf`](../../terraform/azure-enterprise-reference/versions.tf) 的 AzureRM backend 明确要求 Entra/OIDC，禁用 CLI/MSI fallback；Provider 的 `use_workload_identity` 默认 `false`，只有受保护 tfvars 在专门获批的运行中才可开启。Plan 产物绑定当前 SHA、run ID、环境、订阅、资源组、backend 配置摘要、provider lock 摘要、精确 plan 摘要和动作摘要。计划命令的详细日志留在受保护 agent 诊断路径，不输出到 Pipeline 日志。
+`Plan` 使用 Plan 专用 WIF Service Connection、受限 agent pool、只含目标 metadata 的 Variable Group，以及由 owner 管理的 backend/tfvars Secure Files。YAML 把连接名作为 compile-time 字符串参数；Service Connection 不能通过运行时变量替换。Backend 文件在仓库外，哈希进入 manifest。根模块 [`versions.tf`](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/terraform/azure-enterprise-reference/versions.tf) 的 AzureRM backend 明确要求 Entra/OIDC，禁用 CLI/MSI fallback；Provider 的 `use_workload_identity` 默认 `false`，只有受保护 tfvars 在专门获批的运行中才可开启。Plan 产物绑定当前 SHA、run ID、环境、订阅、资源组、backend 配置摘要、provider lock 摘要、精确 plan 摘要和动作摘要。计划命令的详细日志留在受保护 agent 诊断路径，不输出到 Pipeline 日志。
 
 `PlanReview` 与 `Apply` 应关联不同的 Azure DevOps Environment 和 WIF Service Connection。Review 先审阅同一次运行生成的动作摘要；Apply 只下载同一 run 的 artifact，再核对源、目标、锁文件与 Plan 摘要，并使用保存的 Plan 执行。YAML 不直接调用无计划的 `terraform apply`；若 State 已变化或计划过期，应重新 Plan 并重新审阅。
 
@@ -125,7 +125,7 @@ Plan Artifact 可能暴露配置值或敏感数据。只发布必要文件，限
 
 ## 本地实验：验证 YAML 与审批合同
 
-本讲保留刻意离线的 Azure Pipelines：[azure-pipelines.yml](labs/azure-pipelines/azure-pipelines.yml) 只运行 [offline-checks.yml](labs/azure-pipelines/templates/offline-checks.yml)。它关闭自动触发，只 checkout `self`，不配置 Azure task、Service Connection 或 Apply。PyYAML 做普通 YAML 解析，再由 unittest 检查离线文件和企业模板的静态结构；这不是 Azure Pipelines schema compiler，也没有向 Azure DevOps 上传或排队。
+本讲保留刻意离线的 Azure Pipelines：[azure-pipelines.yml](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ07-03/labs/azure-pipelines/azure-pipelines.yml) 只运行 [offline-checks.yml](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ07-03/labs/azure-pipelines/templates/offline-checks.yml)。它关闭自动触发，只 checkout `self`，不配置 Azure task、Service Connection 或 Apply。PyYAML 做普通 YAML 解析，再由 unittest 检查离线文件和企业模板的静态结构；这不是 Azure Pipelines schema compiler，也没有向 Azure DevOps 上传或排队。
 
 离线脚本用合成输入说明 Plan 摘要、源提交和目标绑定，以及敏感值省略和变更拒绝。它们不访问 Azure，也不能证明真实审批身份、WIF、Environment checks 或服务端授权已经生效。模板默认只提供静态设计；是否有服务端保护必须在 Azure DevOps 中检查。
 

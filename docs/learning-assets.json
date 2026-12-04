@@ -1,0 +1,167 @@
+{
+  "archive": {
+    "tag": "archive/pre-learning-slim-2026-12-05",
+    "source": "800998362d1957ed2fb5378295cd43d2c3fe18e5"
+  },
+  "markdown": [
+    "README.md",
+    "docs/HISTORICAL_ARCHIVE.md",
+    "textbook/CURRICULUM.md",
+    "textbook/README.md",
+    "textbook/architecture/README.md",
+    "textbook/architecture/adr/ADR-0001-governance-subscription-boundaries.md",
+    "textbook/architecture/adr/ADR-0002-hub-spoke-vwan.md",
+    "textbook/architecture/adr/ADR-0003-private-connectivity-dns.md",
+    "textbook/architecture/adr/ADR-0004-identity-rbac-policy.md",
+    "textbook/architecture/adr/ADR-0005-terraform-state-delivery.md",
+    "textbook/architecture/adr/ADR-0006-observability-recovery-cost.md",
+    "textbook/architecture/conditional-live-lab.md",
+    "textbook/architecture/enterprise-reference.md",
+    "textbook/architecture/local-learning.md",
+    "textbook/chapters/AZ00-01/chapter.md",
+    "textbook/chapters/AZ01-01/chapter.md",
+    "textbook/chapters/AZ02-01/chapter.md",
+    "textbook/chapters/AZ02-02/chapter.md",
+    "textbook/chapters/AZ02-03/chapter.md",
+    "textbook/chapters/AZ02-04/chapter.md",
+    "textbook/chapters/AZ03-01/chapter.md",
+    "textbook/chapters/AZ03-02/chapter.md",
+    "textbook/chapters/AZ03-03/chapter.md",
+    "textbook/chapters/AZ04-01/chapter.md",
+    "textbook/chapters/AZ04-02/chapter.md",
+    "textbook/chapters/AZ04-03/chapter.md",
+    "textbook/chapters/AZ04-04/chapter.md",
+    "textbook/chapters/AZ05-01/chapter.md",
+    "textbook/chapters/AZ05-02/chapter.md",
+    "textbook/chapters/AZ05-03/chapter.md",
+    "textbook/chapters/AZ06-01/chapter.md",
+    "textbook/chapters/AZ06-02/chapter.md",
+    "textbook/chapters/AZ07-01/chapter.md",
+    "textbook/chapters/AZ07-01/labs/terraform-core/README.md",
+    "textbook/chapters/AZ07-02/chapter.md",
+    "textbook/chapters/AZ07-03/chapter.md",
+    "textbook/chapters/AZ08-01/chapter.md",
+    "textbook/chapters/FIN-01/chapter.md"
+  ],
+  "pdfs": [
+    {
+      "path": "textbook/dist/pdf/AZ00-01_azure-landing-zone-arm-control-plane.pdf",
+      "pages": 9,
+      "sha256": "153c494896477ef171afcb75c39f84f830ea5e88eb9582e7837ffc495544559e"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ01-01_azure-well-architected-reliability.pdf",
+      "pages": 7,
+      "sha256": "5283498418d778aff25a8af2005eb584fffca14e241dbc798be2eea862bb8fcc"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ02-01_azure-vnet-udr-effective-routes.pdf",
+      "pages": 8,
+      "sha256": "4536abe65574096d8ea7a7223f93126c3e3f0992a1ebaf5f8ed91f23b0742745"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ02-02_azure-nsg-asg-network-diagnostics.pdf",
+      "pages": 9,
+      "sha256": "08290e53415ac6dea499760d0ec65cc92125250a7f4e41ce335b6291815b1c9e"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ02-03_azure-private-dns-link-endpoint.pdf",
+      "pages": 12,
+      "sha256": "36ee6265296caae92985d2cedc7bfa0cdd5ded4356ee0a88c216f6f197b90c48"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ02-04_azure-load-balancer-application-gateway-front-door.pdf",
+      "pages": 9,
+      "sha256": "c4d7c884e77960ab655c241657fae339bb3a28ca3af328ef5ee23ff07969537f"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ03-01_microsoft-entra-tokens-azure-rbac.pdf",
+      "pages": 10,
+      "sha256": "877fca425acc234dae72a51160498d04c8d38ad266a6f64b19578520274605fe"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ03-02_managed-identity-key-vault-federation.pdf",
+      "pages": 9,
+      "sha256": "6e314f6d556ed149695de26c6825a60d50f8a5b42850c99c4187bda4782f986f"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ03-03_azure-policy-activity-log-defender-cloud.pdf",
+      "pages": 9,
+      "sha256": "91906d60ff927d20682ecd88221f8762f17abbe230563525bd045e5f53ab96c3"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ04-01_vm-vmss-managed-disk-operations.pdf",
+      "pages": 8,
+      "sha256": "39a7b7fe83889ea71e05b30befd59cddc12b6a6ca3e98c560eb151627dcc7b1d"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ04-02_appservice-container-apps-deployment.pdf",
+      "pages": 8,
+      "sha256": "f2a7c2be944bcb00d0d68f9b38d56ae2c4e3e5388cc6b91d835c7d7bb89b93de"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ04-03_aks-acr-readiness.pdf",
+      "pages": 10,
+      "sha256": "13d5bf31eeaa4823a76f25e386069578f2cb77680bc6bb35834bfa3b074d3070"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ04-04_storage-sql-boundaries.pdf",
+      "pages": 9,
+      "sha256": "0b1e5ee8bbb1bae7d230dfab9565d820f7087ade8c674c1a30e405806641340c"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ05-01_monitor-metrics-alerts.pdf",
+      "pages": 7,
+      "sha256": "2e0bc172ea5271b0b2982d3df7b84a677f4aab339d506bf70d1304a4c8aae422"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ05-02_log-analytics-kql-app-insights.pdf",
+      "pages": 8,
+      "sha256": "7cf1c8f4d45bbf9c1d8fee724878dc9f4a1786de0dff0f50d2364de23162b36e"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ05-03_azure-cli-powershell-resource-graph.pdf",
+      "pages": 7,
+      "sha256": "88c17b3d91180a33b0220238a58c7e65f4b3414f6b5b3d2306abf828390c0fa1"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ06-01_azure-backup-restore-site-recovery.pdf",
+      "pages": 8,
+      "sha256": "2c59b0fc06aba242fa453ac9f29b75215f0e394d6951698f6cdcbaa81d3624f6"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ06-02_incident-response-rca-integrated-banking-case.pdf",
+      "pages": 7,
+      "sha256": "c346f4dd90ef5b724b83d5edb62e028ba3c9aaa1d967f49195f541832fc25362"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ07-01_terraform-core-provider-graph-state-plan-import.pdf",
+      "pages": 9,
+      "sha256": "fe7e9f863aef4dfcea1e63a76a92ae9a33d3c9d88060e648cac7fcd47f019e42"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ07-02_azure-remote-state-locking-drift.pdf",
+      "pages": 9,
+      "sha256": "b7101ba412186359cae0f6f725fdb55e7fa76fb47f9c2aa072b7b80eef1796e1"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ07-03_azure-devops-pipelines-workload-identity.pdf",
+      "pages": 9,
+      "sha256": "c20e6a75cc25b24c91b54ef45f7bbaa70b23e8955b52814d954b80ff8937ae05"
+    },
+    {
+      "path": "textbook/dist/pdf/AZ08-01_azure-hybrid-routing-enterprise-dns.pdf",
+      "pages": 9,
+      "sha256": "b19a95e22703c368a23d08771eac03c550e57e6cb9b7b1f72684289f96e05e34"
+    },
+    {
+      "path": "textbook/dist/pdf/FIN-01_azure-finops-resource-cost-recovery.pdf",
+      "pages": 9,
+      "sha256": "54c3888d903ac15720fe9b87611e6a2339ef7c4b558268a8c6996f70b2c00bbc"
+    }
+  ],
+  "pdfZip": {
+    "path": "textbook/dist/Azure-CloudOps-PDF.zip",
+    "sha256": "29a4ebe975812eca32ad5969d8adc7251c7b0fa3b1abf44bc95b38397eac491d"
+  }
+}

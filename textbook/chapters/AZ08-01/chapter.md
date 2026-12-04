@@ -105,7 +105,7 @@ Hub VNet → Peerings 在 hub 侧允许网关转发（`allowGatewayTransit`）�
 
 ## 本地实验：让三个平面分别失败
 
-附带的 [hybrid-connectivity lab](labs/hybrid-connectivity/README.md) 读取完全合成的 JSON，检查四类合同：hub/spoke 的成对 gateway-transit 属性；BGP 与传播前提；spoke→分支及分支→spoke 两向的最长前缀匹配；以及 DNS inbound/outbound 的 zone link、ruleset link、最长后缀、转发目标与 UDP/TCP 53。合同把路由故障和 DNS 故障分别报告，避免由“IP 看起来可达”推断 DNS 已成功。
+附带的 [hybrid-connectivity lab](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ08-01/labs/hybrid-connectivity/README.md) 读取完全合成的 JSON，检查四类合同：hub/spoke 的成对 gateway-transit 属性；BGP 与传播前提；spoke→分支及分支→spoke 两向的最长前缀匹配；以及 DNS inbound/outbound 的 zone link、ruleset link、最长后缀、转发目标与 UDP/TCP 53。合同把路由故障和 DNS 故障分别报告，避免由“IP 看起来可达”推断 DNS 已成功。
 
 运行基线后复制 JSON，每次只注入一个故障：移除 transit flag、关闭 BGP、删去回程路由、取消 ruleset link、阻断 TCP 53，或制造转发循环。合同应分别报告路由与 DNS 故障，按最长前缀/后缀选择目标，并拒绝猜测等长冲突。本地检查不会连接 Azure、解析 ARM、发送 DNS 封包或模拟 BGP 收敛；通过只证明输入满足这些教学合同。
 
@@ -116,7 +116,7 @@ python textbook/chapters/AZ08-01/labs/hybrid-connectivity/hybrid_contract.py
 python -m unittest discover -s textbook/chapters/AZ08-01/labs/hybrid-connectivity/tests -v
 ~~~
 
-未来 Azure 只读练习的权限、命令和输出边界见[作业手册](labs/hybrid-connectivity/FUTURE-LIVE-READONLY.md)。fixture 中的 `privatelink` 查询仅演示最长后缀匹配；客户端仍使用原服务 FQDN。
+未来 Azure 只读练习的权限、命令和输出边界见[作业手册](https://github.com/miku-wwl/azure-cloudops/blob/800998362d1957ed2fb5378295cd43d2c3fe18e5/textbook/chapters/AZ08-01/labs/hybrid-connectivity/FUTURE-LIVE-READONLY.md)。fixture 中的 `privatelink` 查询仅演示最长后缀匹配；客户端仍使用原服务 FQDN。
 
 真实只读排障时，先固定一笔失败请求的源 VNet/subnet、源 IP、目标 IP、查询名与时间。路由侧查看 peer 状态、通告/接收的目标前缀、gateway transit 和两向 effective routes；DNS 侧同时确认客户端配置的 resolver、条件转发或 ruleset link、命中 suffix、目标 endpoint、Private DNS zone link 与 53 端口路径。不要用 `ping` 代替 DNS，也不要用一次成功的 DNS 响应证明业务 TCP 路径已通。
 
